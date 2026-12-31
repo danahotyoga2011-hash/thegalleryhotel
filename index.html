@@ -6,18 +6,29 @@
 <meta name="robots" content="noindex">
 <title>더 갤러리 호텔 | 게시 테스트</title>
 <style>
-  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #17211f; color: #f4efe6; font-family: "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; word-break: keep-all; }
-  main { padding: 32px; max-width: 560px; }
-  h1 { font-size: clamp(36px, 9vw, 64px); line-height: 1.15; margin: 0 0 20px; }
+  body { margin: 0; min-height: 100vh; background: #17211f; color: #f4efe6; font-family: "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; word-break: keep-all; }
+  main { min-height: 100vh; display: grid; }
+  figure { margin: 0; position: relative; min-height: 46vh; }
+  img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  figcaption { position: absolute; left: 16px; bottom: 16px; padding: 6px 10px; background: #17211f; font-size: 14px; }
+  .text { padding: 32px; align-self: center; max-width: 560px; }
+  @media (min-width: 800px) { main { grid-template-columns: 3fr 2fr; } .text { padding: 48px; } }
+  h1 { font-size: clamp(36px, 5vw, 64px); line-height: 1.15; margin: 0 0 20px; }
   p { font-size: 18px; line-height: 1.7; margin: 0 0 12px; }
   .note { margin-top: 32px; padding-top: 16px; border-top: 1px solid #64716c; font-size: 15px; color: #c3cbc6; }
 </style>
 </head>
 <body>
 <main>
+  <figure>
+    <img src="images/sample-photo.webp" width="1460" height="846" alt="나무 난간이 둥글게 휘어진 계단을 위에서 내려다본 모습">
+    <figcaption>임시 사진 (실제 호텔 아님)</figcaption>
+  </figure>
+  <div class="text">
   <h1>더 갤러리 호텔</h1>
   <p>새 홈페이지를 준비하고 있습니다.</p>
-  <p class="note">게시 테스트용 샘플 페이지입니다. 이 화면이 보이면 게시에 성공한 것입니다. (테스트 1번, 2026-12-31)</p>
+  <p class="note">게시 테스트용 샘플 페이지입니다. 이 화면이 보이면 게시에 성공한 것입니다. (테스트 2번, 2026-12-31)</p>
+  </div>
 </main>
 </body>
 </html>
